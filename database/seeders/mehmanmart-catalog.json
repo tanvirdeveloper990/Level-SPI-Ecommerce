@@ -1,0 +1,106 @@
+[
+  [
+    "Kids & Mom",
+    [
+      [
+        "Kids Care",
+        "Baby Care Essentials",
+        650,
+        550,
+        "bottle"
+      ],
+      [
+        "Mom Care",
+        "Mom Care Comfort Kit",
+        1200,
+        990,
+        "bottle"
+      ]
+    ]
+  ],
+  [
+    "Personal Care",
+    [
+      [
+        "Feminine Hygiene",
+        "Everyday Hygiene Pack",
+        350,
+        299,
+        "pack"
+      ],
+      [
+        "Trimmer & Others",
+        "Rechargeable Grooming Trimmer",
+        1800,
+        1490,
+        "trimmer"
+      ],
+      [
+        "Medical & Health",
+        "Digital Thermometer",
+        450,
+        390,
+        "thermometer"
+      ]
+    ]
+  ],
+  [
+    "Fashion & Life Style",
+    [
+      [
+        "Traditional Cloth",
+        "Traditional Cotton Kurti",
+        1800,
+        1490,
+        "dress"
+      ],
+      [
+        "Ladies Under Garment",
+        "Everyday Comfort Innerwear",
+        650,
+        550,
+        "pack"
+      ],
+      [
+        "Ladies Night Wear",
+        "Cotton Nightwear Set",
+        1400,
+        1190,
+        "dress"
+      ]
+    ]
+  ],
+  [
+    "Food & Beverage",
+    [
+      [
+        "Honey",
+        "Honey 500g",
+        800,
+        690,
+        "jar"
+      ],
+      [
+        "Mustard Oil",
+        "Mustard Oil 1 Litre",
+        400,
+        350,
+        "bottle"
+      ],
+      [
+        "Coconut Oil",
+        "Coconut Oil 500ml",
+        600,
+        499,
+        "bottle"
+      ],
+      [
+        "Tea & Coffee",
+        "Premium Tea 200g",
+        350,
+        299,
+        "pack"
+      ]
+    ]
+  ]
+]

@@ -1,0 +1,50 @@
+{
+ "kids-mom": [
+  ["baby-feeding-bottle","Baby Feeding Bottle 250ml","kids-care",450,390,"Anti-colic, BPA-free feeding bottle with a soft silicone nipple."],
+  ["baby-lotion","Baby Lotion 200ml","kids-care",420,360,"Gentle moisturising lotion for a baby's delicate skin."],
+  ["baby-powder","Baby Powder 400g","kids-care",380,330,"Soft, skin-friendly powder that keeps your baby fresh and dry."],
+  ["baby-diaper-pack","Baby Diaper Pack (Medium)","kids-care",1450,1290,"Ultra-soft, leak-guard diapers for all-day comfort."],
+  ["baby-wipes","Baby Wipes 80 pcs","kids-care",320,280,"Alcohol-free, gentle wipes for hands, face and nappy changes."],
+  ["baby-shampoo","Baby Shampoo 200ml","kids-care",360,310,"Tear-free, mild shampoo for soft and shiny baby hair."],
+  ["baby-pacifier","Baby Pacifier (2 pcs)","kids-care",250,210,"Orthodontic silicone pacifiers, soft and easy to clean."],
+  ["baby-rattle","Colourful Baby Rattle","kids-care",280,240,"Bright and safe rattle that helps develop grip and hearing."],
+  ["teddy-bear","Soft Teddy Bear","kids-care",950,790,"Cuddly, super-soft teddy bear, a perfect gift for little ones."],
+  ["mom-care-cream","Mom Care Body Cream 250g","mom-care",780,650,"Rich, nourishing cream that keeps a mother's skin soft and supple."]
+ ],
+ "personal-care": [
+  ["hair-trimmer","Rechargeable Hair Trimmer","trimmer-others",1800,1490,"Cordless trimmer with sharp blades and long battery life."],
+  ["digital-thermometer","Digital Thermometer","medical-health",450,390,"Fast and accurate digital reading with an easy-to-read display."],
+  ["toothbrush","Soft Bristle Toothbrush","trimmer-others",120,99,"Soft bristles that clean gently and thoroughly."],
+  ["face-wash","Neem Face Wash 100ml","trimmer-others",290,249,"Refreshing neem face wash for clean, clear skin."],
+  ["herbal-shampoo","Herbal Shampoo 340ml","trimmer-others",520,450,"Herbal formula that strengthens and nourishes hair from root to tip."],
+  ["hand-sanitizer","Hand Sanitizer 250ml","medical-health",250,210,"70% alcohol sanitizer that kills germs without drying your hands."],
+  ["body-lotion","Moisturising Body Lotion 400ml","trimmer-others",650,560,"Long-lasting moisture for soft, glowing skin."],
+  ["beauty-soap","Rose Beauty Soap","trimmer-others",95,80,"Gentle rose-scented soap for daily use."],
+  ["perfume","Mirage Eau de Parfum 50ml","trimmer-others",1900,1590,"Long-lasting, elegant fragrance for everyday wear."],
+  ["sanitary-pads","Ultra Soft Sanitary Pads (8 pcs)","feminine-hygiene",190,165,"Ultra-thin, soft and comfortable protection all day."]
+ ],
+ "fashion-life-style": [
+  ["cotton-kurti","Cotton Kurti","traditional-cloth",1800,1490,"Breathable cotton kurti with elegant embroidery detail."],
+  ["basic-tshirt","Classic Cotton T-Shirt","ladies-under-garment",650,550,"Soft, everyday cotton tee with a comfortable fit."],
+  ["polo-shirt","Casual Polo Shirt","ladies-under-garment",950,820,"Smart casual polo with a breathable, durable fabric."],
+  ["silk-saree","Silk Blend Saree","traditional-cloth",3200,2790,"Rich silk-blend saree with a beautiful golden border."],
+  ["sneakers","Everyday Sneakers","ladies-night-wear",2100,1790,"Lightweight, cushioned sneakers for all-day comfort."],
+  ["leather-handbag","Leather Look Handbag","traditional-cloth",2600,2190,"Spacious, stylish handbag with a sturdy handle."],
+  ["backpack","Travel Backpack","traditional-cloth",1700,1450,"Roomy water-resistant backpack for school, office and travel."],
+  ["leather-wallet","Men's Leather Wallet","traditional-cloth",900,760,"Slim bi-fold wallet with multiple card slots."],
+  ["wrist-watch","Classic Wrist Watch","traditional-cloth",2400,1990,"Timeless analog watch with a comfortable strap."],
+  ["sunglasses","UV Protection Sunglasses","traditional-cloth",800,690,"Stylish sunglasses with UV400 lens protection."]
+ ],
+ "food-beverage": [
+  ["honey","Pure Honey 500g","honey",800,690,"100% natural, unprocessed honey."],
+  ["mustard-oil","Mustard Oil 1 Litre","mustard-oil",400,350,"Cold-pressed mustard oil with a strong, authentic aroma."],
+  ["coconut-oil","Coconut Oil 500ml","coconut-oil",600,499,"Pure coconut oil for cooking, skin and hair."],
+  ["premium-tea","Premium Tea 400g","tea-coffee",480,420,"Strong, aromatic black tea from selected tea gardens."],
+  ["coffee","Rich Roast Coffee 250g","tea-coffee",750,650,"Freshly roasted, smooth coffee with a rich aroma."],
+  ["dates","Premium Dates 500g","honey",650,560,"Soft, sweet and naturally energising premium dates."],
+  ["almonds","Raw Almonds 250g","honey",720,620,"Crunchy, protein-rich raw almonds."],
+  ["basmati-rice","Basmati Rice 5kg","honey",950,850,"Long-grain, fragrant basmati rice."],
+  ["ghee","Pure Ghee 500g","honey",980,860,"Rich, aromatic pure ghee made the traditional way."],
+  ["turmeric-powder","Turmeric Powder 200g","honey",180,150,"Pure ground turmeric with a vibrant colour and flavour."]
+ ]
+}
